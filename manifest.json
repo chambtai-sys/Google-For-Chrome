@@ -1,0 +1,42 @@
+{
+  "manifest_version": 3,
+  "minimum_chrome_version": "88",
+  "incognito": "split",
+  "name": "Pesquisa Google em Português - ChromeOS",
+  "version": "1.0.1",
+  "description": "Pesquise no Google e veja os resultados em português com interface estilizada como ChromeOS. Resultados rápidos e interface limpa inspirada no design do ChromeOS.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage",
+    "tabs"
+  ],
+  "host_permissions": [
+    "https://www.google.com/*",
+    "https://www.google.com.br/*",
+    "https://www.bing.com/*",
+    "https://serpapi.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Pesquisa Google em Português - ChromeOS",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "48": "icons/icon-48.png",
+      "128": "icons/icon-128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon-16.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "author": "Desenvolvedor de Extensões",
+  "homepage_url": "https://www.google.com.br",
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'"
+  }
+}
