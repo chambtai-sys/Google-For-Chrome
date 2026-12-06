@@ -2,6 +2,10 @@
 
 Uma extensão elegante e moderna para Chrome que permite pesquisar no Google e exibir os resultados em português, com uma interface estilizada no design do ChromeOS.
 
+> ## ⚠️ Aviso de encerramento
+>
+> A partir de **janeiro de 2027**, os servidores do Google Search for Chrome serão desligados. Este repositório será colocado em modo **somente leitura (read-only)** e **arquivado** no GitHub. Após o desligamento, a extensão poderá deixar de funcionar total ou parcialmente. Consulte o [aviso completo de encerramento](AVISO_ENCERRAMENTO.md) para mais informações.
+
 ![Chrome Extension](https://img.shields.io/badge/Chrome%20Extension-Manifest%20v3-blue?style=flat-square)
 ![Version](https://img.shields.io/badge/Version-1.0.1-green?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-yellow?style=flat-square)
@@ -33,7 +37,7 @@ Google-For-Chrome/
 │   └── icon-128.png
 ├── README.md                        # Este arquivo
 ├── INSTALACAO_PASSO_A_PASSO.md     # Guia de instalação detalhado
-├── DOCUMENTACAO_TECNICA.md         # Documentação técnica
+├── DOCUMENTACAO_TECNICA.md          # Documentação técnica
 └── RESUMO_PROJETO.txt              # Resumo do projeto
 ```
 
@@ -93,16 +97,19 @@ A extensão utiliza uma paleta de cores moderna inspirada no ChromeOS:
 ## 🔧 Tecnologias Utilizadas
 
 ### Frontend
+
 - **HTML5** - Estrutura semântica
 - **CSS3** - Estilização com variáveis CSS e Flexbox
 - **JavaScript ES6+** - Lógica interativa
 
 ### Backend
+
 - **Chrome Extension API** (Manifest v3)
 - **Service Workers** - Processamento de background
 - **Chrome Storage API** - Armazenamento local
 
 ### APIs Externas
+
 - **Google Search** - Resultados de pesquisa
 - **SerpAPI** - Alternativa para busca de resultados
 
@@ -229,13 +236,15 @@ Desenvolvida com ❤️ por **Manus AI**
 
 ## 📅 Histórico de Versões
 
-### v1.0.1 (Novembro 2025)
+### v1.0.1 (Novembro de 2025)
+
 - Adicionado suporte a múltiplas APIs de busca
 - Melhorado tratamento de erros
 - Otimização de performance
 - Documentação completa
 
-### v1.0.0 (Novembro 2025)
+### v1.0.0 (Novembro de 2025)
+
 - Lançamento inicial
 - Funcionalidade básica de pesquisa
 - Design ChromeOS
