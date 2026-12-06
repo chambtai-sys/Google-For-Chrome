@@ -4,7 +4,7 @@ Uma extensão elegante e moderna para Chrome que permite pesquisar no Google e e
 
 > ## ⚠️ Aviso de encerramento
 >
-> A partir de **janeiro de 2027**, os servidores do Google Search for Chrome serão desligados. Este repositório será colocado em modo **somente leitura (read-only)** e **arquivado** no GitHub. Após o desligamento, a extensão poderá deixar de funcionar total ou parcialmente. Consulte o [aviso completo de encerramento](AVISO_ENCERRAMENTO.md) para mais informações.
+> A partir de **janeiro de 2027**, os servidores do Google Search for Chrome serão desligados e Este repositório será colocado em modo **somente leitura (read-only)** e **arquivado** no GitHub. Após o desligamento, a extensão poderá deixar de funcionar total ou parcialmente. Consulte o [aviso completo de encerramento](AVISO_ENCERRAMENTO.md) para mais informações.
 
 ![Chrome Extension](https://img.shields.io/badge/Chrome%20Extension-Manifest%20v3-blue?style=flat-square)
 ![Version](https://img.shields.io/badge/Version-1.0.1-green?style=flat-square)
